@@ -15,6 +15,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageFilter
 
+import utils.transport
+import utils.session
 BASE_W, BASE_H = 1536, 1024
 
 # name: (left, top, right, bottom) in 1536x1024 coordinates, above the labels
